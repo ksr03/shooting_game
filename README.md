@@ -13,7 +13,7 @@
 <br><br>
 
 ## 🔷 使い方
-[こちらからプレイできます](https://www.ksr03-dev.com/game)
+[こちらからプレイできます](https://shiro-page.pages.dev/long-flight)
 <br><br>
 
 ## 🔷 利用したもの
